@@ -1,20 +1,25 @@
-# 🚀 Master Progress Tracker — DevOps Job Switch 2027
+# 🚀 Master Progress Tracker — DevOps & Multi-Cloud Job Switch 2027
 
-> **Mission:** Complete DevOps + AI skills by December 2026. Start applying **January 1, 2027**.
-> **Today:** Oct 21, 2026 | **Days to Go-Live:** ~102 days
+> **🔥 ACTIVE v2 PLAN (Updated Dec 25, 2026):** Your primary execution plan is now [**17-5Month-MultiCloud-Plan-2027/**](./17-5Month-MultiCloud-Plan-2027/README.md) (Mon **Dec 28, 2026** → Sun **May 30, 2027**, 20 hrs/wk = 440 core hrs, AWS + Azure + DevOps + GenAI + 16 Projects).
+> **Legacy Baseline Snapshot:** Recounted directly from `03-Progress-Tracker/progress-tracker.md` on Dec 25, 2026 (**24/158** videos, **30/138** CKA rows, **0/46** AZ-104 rows).
+> **Today:** Dec 25, 2026 | **Batch Start:** Mon Dec 28, 2026 | **Full Applications:** May 3, 2027
 
 ---
 
-## 🗺️ Big Picture Timeline
+## 🗺️ Big Picture Timeline (Updated v2)
 
 | Phase | Period | Focus | Status |
 |-------|--------|-------|--------|
-| **Phase 1** | Aug – Sep | Foundations + Core DevOps (158 videos) | 🟨 In Progress |
-| **Phase 2 (CKA)** | Sep 17 – Jan 30 | KodeKloud CKA Course (300 lessons) | 🟨 In Progress |
-| **Phase 3 (AZ-104)** | Oct 31 – Dec 14 | AZ-104 Study Notes (27 days) | ⬜ Not Started |
-| **🎯 CKA Exam** | **February 1, 2027** | Certified Kubernetes Administrator | ⬜ |
-| **🎯 AZ-104 Exam** | **November 15, 2026** | Azure Administrator Associate | ⬜ |
-| **🎯 Job Applications** | **February 1, 2027** | Resume live, applying to roles | ⬜ |
+| **Month 1 (W01–W04)** | Dec 28, 2026 – Jan 24, 2027 | Hardware, Networking, Linux (70+ cmds), Git/GitHub, GitLab, Maven | ⬜ Starting Mon |
+| **Month 2 (W05–W08)** | Jan 25 – Feb 21, 2027 | AWS Solution Architect (32 mods, Projects #1–#4) | ⬜ |
+| **Month 3 (W09–W12)** | Feb 22 – Mar 21, 2027 | Microsoft Azure (30 mods, Projects #1–#4) + AZ-104 | ⬜ |
+| **Month 4 (W13–W17)** | Mar 22 – Apr 25, 2027 | Terraform, Jenkins, Docker, Ansible, K8s + Projects #5–#8 | ⬜ |
+| **Month 5 (W18–W22)** | Apr 26 – May 30, 2027 | Python, Prom/Grafana, GenAI Capstone, Certs & Job Launch | ⬜ |
+| **Legacy CKA (KodeKloud)** | Ongoing (30/138 rows done) | Resume in W17 → Mock/killer.sh W18–W19 | 🟨 In Progress |
+| **🎯 AWS SAA-C03 (optional)** | **Mar 7, 2027** | Solutions Architect Associate | ⬜ |
+| **🎯 AZ-104 Exam** | **Apr 4, 2027** | Azure Administrator Associate | ⬜ |
+| **🎯 CKA Exam** | **May 16, 2027** | Certified Kubernetes Administrator | ⬜ |
+| **🎯 Job Applications** | **Apr 19 (warm) / May 3 (full)** | Resume live, 60–80 targeted roles | ⬜ |
 
 > **Legend:** ⬜ Not Started | 🟨 In Progress | ✅ Complete
 
@@ -27,12 +32,12 @@
 
 | Phase | Videos | Period | Watched | Status |
 |-------|--------|--------|---------|--------|
-| Phase 1 — Foundations & Core DevOps | 1–53 | Aug–Sep | 22/53 | 🟨 |
+| Phase 1 — Foundations & Core DevOps | 1–53 | Aug–Sep | 24/53 *(23 ✅, 1 ☑)* | 🟨 |
 | Phase 2 — AWS Primary | 54–81 | Sep–Oct | 0/28 | ⬜ |
 | Phase 3 — Azure & IaC (Terraform) | 82–118 | Oct–Nov | 0/37 | ⬜ |
 | Phase 4 — Python & AI DevOps | 119–148 | Nov–Dec | 0/30 | ⬜ |
 | Phase 5 — Observability & Interview | 149–158 | Dec–Jan | 0/10 | ⬜ |
-| **TOTAL** | **1–158** | | **13/158** | 🟨 |
+| **TOTAL** | **1–158** | | **24/158** | 🟨 |
 
 > 📝 Update the Status and Watched counts here weekly. Full per-video checkboxes are in [progress-tracker.md](./03-Progress-Tracker/progress-tracker.md).
 
@@ -58,8 +63,8 @@
 
 ## ☸️ Section 2 — CKA: KodeKloud Course (Sep 17 – Jan 30)
 
-> **Full lesson-by-lesson tracker:** [kodekloud-cka-tracker.md](./05-Certifications/kodekloud-cka-tracker.md) — 300 lessons
-> **Exam Date:** January 1, 2027 | **Pace:** ~2.2 lessons/day
+> **Full lesson-by-lesson tracker:** [kodekloud-cka-tracker.md](./06-Certifications/kodekloud-cka-tracker.md) — 300 lessons
+> **Recalibrated Exam Date:** May 16, 2027 | **Current Progress:** 30/138 schedule rows done (in `progress-tracker.md`)
 
 ### Module Summary
 
@@ -208,15 +213,17 @@
 
 | Resource | Link |
 |----------|------|
-| 📍 Roadmap | [roadmap.md](./01-Roadmap/roadmap.md) |
-| 📋 Weekly Plan | [weekly-plan.md](./02-Weekly-Plan/weekly-plan.md) |
-| 📺 AZ-104 YouTube Tracker | [az-104-youtube-tracker.md](./08-Video-Tracker/az-104-youtube-tracker.md) |
-| 📅 Combined Daily Calendar | [combined-daily-calendar.md](./05-Certifications/combined-daily-calendar.md) |
+| 🔥 **5-Month Multi-Cloud Plan (v2)** | [17-5Month-MultiCloud-Plan-2027/README.md](./17-5Month-MultiCloud-Plan-2027/README.md) |
+| 📊 **Syllabus Gap Matrix** | [syllabus-gap-matrix.md](./17-5Month-MultiCloud-Plan-2027/syllabus-gap-matrix.md) |
+| ⏱️ **Daily Time Blocks (2h/5h)** | [daily-time-blocks.md](./17-5Month-MultiCloud-Plan-2027/daily-time-blocks.md) |
+| 📍 Legacy Roadmap | [roadmap.md](./01-Roadmap/roadmap.md) |
+| 📋 Legacy Weekly Plan | [weekly-plan.md](./02-Weekly-Plan/weekly-plan.md) |
+| 📺 AZ-104 YouTube Tracker | [az-104-youtube-tracker.md](./13-Video-Tracker/az-104-youtube-tracker.md) |
+| 📅 Combined Daily Calendar | [combined-daily-calendar.md](./06-Certifications/combined-daily-calendar.md) |
 | ✅ Video Tracker (full) | [progress-tracker.md](./03-Progress-Tracker/progress-tracker.md) |
-| ☸️ CKA Lesson Tracker | [kodekloud-cka-tracker.md](./05-Certifications/kodekloud-cka-tracker.md) |
-| ☁️ AZ-104 Daily Notes | [AZ-104 README](../devops-labs/devops-labs/05_AZ_104_Exam/Daily_Study_Notes/README.md) |
-| 🎤 Interview Prep | [interview-prep.md](./06-Interview-Prep/interview-prep.md) |
+| ☸️ CKA Lesson Tracker | [kodekloud-cka-tracker.md](./06-Certifications/kodekloud-cka-tracker.md) |
+| 🎤 Interview Prep | [interview-prep.md](./07-Interview-Prep/interview-prep.md) |
 | 🌐 Cloudflare Tunnel Lab | [cloudflare-tunnel-lab.md](./11-Labs-and-Validation/cloudflare-tunnel-lab.md) |
 | 🚀 Gateway API Sprint | [gateway-api-sprint.md](./02-Weekly-Plan/gateway-api-sprint.md) |
 | 📊 Dynatrace Operator & Key Vault Lab | [08-Dynatrace-Operator-AKS-KeyVault-Deployment.md](./11-Labs-and-Validation/08-Dynatrace-Operator-AKS-KeyVault-Deployment.md) |
-| 🖨️ Print Sheet | [job-tracker.html](./print/job-tracker.html) |
+| 🖨️ Print Sheet | [job-tracker.html](./15-Print-Templates/job-tracker.html) |
